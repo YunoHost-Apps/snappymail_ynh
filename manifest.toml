@@ -5,7 +5,7 @@ name = "SnappyMail"
 description.en = "Simple, modern, lightweight & fast web-based e-mail client"
 description.fr = "Client de messagerie Web simple, moderne, léger et rapide"
 
-version = "3.2.1~ynh1"
+version = "3.3.1~ynh1"
 
 maintainers = []
 
@@ -46,8 +46,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/the-djmaze/snappymail/releases/download/v3.2.1/snappymail-3.2.1.tar.gz"
-        sha256 = "3f950278226979fb72cc01844cd98a264e7ec60f72c8c88969533bd60a2c76ee"
+        url = "https://github.com/the-djmaze/snappymail/releases/download/v3.3.1/snappymail-3.3.1.tar.gz"
+        sha256 = "9ad7bf744aa602791668d01d7305df7871c7d04c59934a3f713b87bb4a3e917b"
         in_subdir = false
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset = "^snappymail-[0-9\\.\\-]*tar.gz$"
